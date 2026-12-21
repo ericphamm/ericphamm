@@ -2,13 +2,16 @@
 
 QA Engineer and Software Developer in Prague. I lead QA for a regulated consumer-lending platform and develop software for small businesses.
 
-QA: E2E automation with Playwright, API, integration and security testing, SQL data validation
+**QA:** E2E automation with Playwright, API, integration and security testing, SQL data validation
 
-Development: Java, Spring Boot, React, PostgreSQL
+**Development:** Java, Spring Boot, React, PostgreSQL
 
-Currently building: Retail POS (private repo), an offline-first point-of-sale system with EET 2.0 (Czech electronic sales reporting) integration
+**Current projects**
+- **Retail POS** (private repo): offline-first point-of-sale system with EET 2.0 (Czech electronic sales reporting) integration, developed for a pilot store
 
-Tools: Playwright · JavaScript · Java · Spring Boot · React · Postman · Swagger · MySQL · PostgreSQL · Docker · Git
+**Tools:** Playwright · JavaScript · Java · Spring Boot · React · Postman · Swagger · MySQL · PostgreSQL · Docker · Git
+
+📫 [LinkedIn](https://www.linkedin.com/in/ericthangpham/)
 
 ---
 <p align="left">
