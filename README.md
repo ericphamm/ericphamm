@@ -1,14 +1,14 @@
-### Hi, I'm Eric 👋
+## Hi, I'm Eric 👋
 
-I'm a Junior Software Developer and Software Tester based in Prague, with a strong foundation in backend development and practical experience in testing banking applications.
+QA Engineer and Software Developer in Prague. By day I lead QA for a regulated consumer-lending platform. Outside of work I build my own projects.
 
-🛠️ **Tech Stack**: Java • Spring Boot • REST API • PostgreSQL • React • JUnit • Postman
+QA: E2E automation with Playwright, API, integration and security testing, SQL data validation
 
-📦 **Tools**: Git • IntelliJ • JIRA • VS Code  • Docker • Swagger
+Development: Java, Spring Boot, React, PostgreSQL
 
-🔍 **Focus**: Backend logic, API development & testing, unit/integration tests, automation basics
+Currently building: Retail POS (private repo), an offline-first point-of-sale system with EET 2.0 integration
 
-Software engineer student at <a href="https://www.42prague.com">42 Prague</a>.
+Tools: Playwright · JavaScript · Java · Spring Boot · React · Postman · Swagger · MySQL · PostgreSQL · Docker · Git
 
 ---
 <p align="left">
