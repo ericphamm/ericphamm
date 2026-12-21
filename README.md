@@ -1,12 +1,12 @@
 ## Hi, I'm Eric 👋
 
-QA Engineer and Software Developer in Prague. By day I lead QA for a regulated consumer-lending platform. Outside of work I build my own projects.
+QA Engineer and Software Developer in Prague. I lead QA for a regulated consumer-lending platform and develop software for small businesses.
 
 QA: E2E automation with Playwright, API, integration and security testing, SQL data validation
 
 Development: Java, Spring Boot, React, PostgreSQL
 
-Currently building: Retail POS (private repo), an offline-first point-of-sale system with EET 2.0 integration
+Currently building: Retail POS (private repo), an offline-first point-of-sale system with EET 2.0 (Czech electronic sales reporting) integration
 
 Tools: Playwright · JavaScript · Java · Spring Boot · React · Postman · Swagger · MySQL · PostgreSQL · Docker · Git
 
